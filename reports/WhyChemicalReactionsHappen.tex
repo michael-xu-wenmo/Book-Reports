@@ -1,0 +1,60 @@
+\chapter{Why Chemical Reactions Happen}
+
+\section{Overview}
+This book, written by James Keeler and Peter Wothers, aims to explain the question "Why chemical reactions happen" by first introducing the idea of entropy in thermal dynamics. The second law of thermodynamics states that the total entropy change of the whole universe must increase over time. As a result, one can define a quantity called the Gibbs Free Energy change which must be negative for a reaction to happen. The writer used this idea to explain various phenomenon such as why doesn't ice freeze at 5 \textdegree C but rater 0 \textdegree C.
+
+However, a question that produced by this explanation is that why certain reactions causes certain energy changes? The core theory behind is quantum mechanics. Using ideas like the wave-particle duality of matter, one can figure out the possible electron configurations bounded by a hydrogen potential. Due to the Pauli exclusion principle, this means that each electron configuration, orbitals, will have different discrete energies and shapes. For an atom, it is the movement of electrons through these different orbitals that has caused these energy changes. The calculation of these orbitals are done by solving the associated Schrodinger equations specified by their corresponding potentials. Each orbital is then identified using 3 quantum numbers: $n$, $l$, and $m_l$ (See more detailed explanation in 1.2.2).
+
+For more complex systems like a molecule, the orbitals are much harder to calculate analytically. As a result, computer simulations are used to calculate and visualise them numerically. Different theories were used to explain the different shapes of these orbitals. The idea of hybridisation is adopted first which did give a decently accurate prediction of the energy levels. However, it is soon realised that hydridised orbitals failed to explain some of the spacial configurations of some molecules. One must switch to the molecular orbital theory for a more accurate explanation of electron behaviors in a molecule.
+
+During the formation of covalent bonds, two orbitals with similar energy levels are said to be constructively interfering with each other. As wavefunction squared represents the probability density of an electron appearing in a certain region, constructive interference means that electrons are more likely to appear in the bonding region which therefore decreases the overall energy of the system. Note that orbitals with different energy levels will result in a weaker match of the orbitals since energy is proportional to the frequency of the wavefunction. This will cause the electron density to favour in one side of the bond which produces a polar bond. The phase of the orbitals also matters. An out of phase interaction of orbitals will result in destructive interference. This is called antibonding which can increase the energy level of the system.
+
+The energy change of certain reactions can all be explained by a series of interactions between these molecular orbitals, mainly the highest occupied molecular orbital (HOMO) and the lowest unoccupied molecular orbital (LUMO). In an typical reaction, it is mainly the HOMO of one species attacking the LUMO of another species which results in the forming of an antibond. As the raised energy fall back down again, electrons reconfigure in a way so that the product of the reaction will be formed. This is a very complicated interaction and many factors like the inducing and conjugate effects of different groups, leaving capabilities, solvents, temperatures, must all be considered. In addition to that, equilibriums in reversible reactions and side reactions must also be controlled for the desired product to be made. Each case is explained with lots of examples in the book.
+
+Chemists uses these theories to invent new reactions to make new materials, pharmaceuticals, fuels, etc to. Only by truly understanding the concepts mentioned above, one can then understand why and how reactions occur.
+
+\section{Key Ideas}
+\subsection{Gibbs Free Energy}
+The second law of thermodynamics states that the net entropy change of the universe must always increase. Where the entropy measures the amount of chaos in a system. It is defined using this formula:
+
+\begin{equation}
+    S = k_b \sum p_i ln(p_i)
+\end{equation}
+
+S is the entropy of the system with units of $JK^{-1}$. $k_b$ is the Boltzmann constant and the the sigma notation denotes the logarithmic expected value of the different microstates which the particles in the system can occupy.
+The entropy of the whole universe can be considered as the sum of the entropies of the system and the environment:
+
+\begin{equation}
+    S_{univ} = S_{sys} + S_{surr}
+\end{equation}
+
+As temperature is defined as the rate of change of energy with respect to entropy, and energy change of the system equals the negative energy change of the surroundings, one can rewrite figure 1.2 to the following:
+
+\begin{equation}
+    S_{univ} = S_{sys} - \frac{\Delta H_{sys}}{T_{sys}}
+\end{equation}
+
+Multiplying the equation by -T, can equating this to $\Delta G$. One has defined the quantity Gibbs free energy change:
+
+\begin{equation}
+    \Delta G = -T_{sys}S_{univ} = \Delta H_{sys} - T_{sys}S_{sys}
+\end{equation}
+
+Note that the first part of the formula is saying that $-\Delta G/T_{sys}$ is equivalent as the entropy change of the whole universe. My understanding of this formula is that $\Delta G$ is like the change in the total ``usable energy" of the universe. The other part of the formula simply gives a method of calculating this change in Gibbs energy in terms of only the quantities of a system, independent of the environment. The intuition behind Gibbs energy is that due to the increase of the entropy of the universe, the total amount of usable energy will decrease and turn into unusable thermal energy as a reaction proceeds. This is also why for a reaction to be spontaneous, its $\Delta G$ must be negative (Obviously it is not saying that the reaction will not occur completely. Some reactants can still overcome the energy barriers using quantum interactions. It is just that the net position of the equilibrium sits in a position that it favours the reverse reaction so strongly that it forward reaction simply as not effects.)
+
+\subsection{Orbitals}
+Atomic orbitals are the possible configurations of electrons in that atom. Each orbital is a wavefunction which the amplitude squared is the probability density of one finding that electron in that region. By solving the 3D Schrodinger equation with the Coulomb potential, one can determine the mathematical model of the energy and shape of each orbital. The exact detail is not shown in the book but the Schrodinger equation looks like this:
+
+\begin{equation}
+    - \frac{\hbar^2}{2m}\nabla^2 \psi(r,\theta,\phi) - \frac{e^2}{4\pi \epsilon_0 r}\psi(r,\theta,\phi) = E\psi(r,\theta,\phi)
+\end{equation}
+
+Each solution of the eigenfunction $\psi(r,\theta,\phi)$ can be specified by three integers. They are: the Principal quantum number, $n$; orbital angular momentum quantum number, $l$; magnetic quantum number, $m_l$. The number $n$ can be interpreted as the shell of the electrons, and $l$ can be interpreted as the subshell. Together, $n$ and $l$ specifies the energy and the shape of each orbital. The last value $m_l$ determines the spacial orientation of each orbital. For example, for a $p$ orbital, there can be $p_x$, $p_y$, and $p_z$ three different orientations. $m_l$ describes exactly which one that you are referring to.
+
+\subsection{Molecular Orbital}
+Since electrons can exhibit a wave-like property, when orbitals with similar energies overlap with each other, they can actually interfere according to there phase difference. An in phase interaction causes the electron density to build up in between the bonding region which can lower the energy of the system. In another hand, an out of phase interaction can cause the electron density to drop to zero in the bonding region due to destructive interference which can raise the energy of the system. This is the difference between bond and antibond. 
+
+During a typical chemical reaction, Sn1 for example, the pair of electrons in the HOMO of the nucleophile can interact efficiently with the LUMO of the electrophile. When the LUMO is occupied, an antibond will therefore form in the original molecule which increases the overall energy. A bond also forms between the nucleophile and electrophile due to HOMO LUMO interaction which makes an intermediate of the two molecules. As high energy states are unstable, the intermediate will quickly break the corresponding bond in the original molecule and rearrange itself into a lower energy state.
+
+\section{Thoughts}
+Overall a very useful book for anyone who want to do anything related to chemistry. It gives one insight to how and why reactions happen. This is very important to organic chemistry and chemical engineering as the theories in the book can be used to design new synthesis routes or control the yield of certain industrial process. From an academic perspective, it doesn't have much in the mathematical side of the theories. It focuses more on the basic understandings of the theories and explained by diagrams with examples rather than complicated mathematical formulas and calculations. This made it very accessible to undergraduate or even sixth form students as they won't have much foundations in the mathematics of quantum mechanics. However, one might find some of the concepts hard to understand due to the lack of foundation of basic quantum mechanics knowledge. I personally find it much easier to read after going through some undergraduate quantum mechanics lectures first. Generally, a very fascinating and insightful book to read for any ambitious sixth form students. Highly recommended.

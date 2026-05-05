@@ -1,0 +1,7 @@
+\contentsline {chapter}{\numberline {1}Why Chemical Reactions Happen}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Overview}{1}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Key Ideas}{2}{section.1.2}%
+\contentsline {subsection}{\numberline {1.2.1}Gibbs Free Energy}{2}{subsection.1.2.1}%
+\contentsline {subsection}{\numberline {1.2.2}Orbitals}{2}{subsection.1.2.2}%
+\contentsline {subsection}{\numberline {1.2.3}Molecular Orbital}{3}{subsection.1.2.3}%
+\contentsline {section}{\numberline {1.3}Thoughts}{3}{section.1.3}%
